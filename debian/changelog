@@ -1,3 +1,9 @@
+mamolinux-settings (26.04.2.2) resolute; urgency=medium
+
+  * Use Ptyxis as default terminal (#73)
+
+ -- Himadri Sekhar Basu <hsb10@iitbbs.ac.in>  Fri, 25 Dec 2026 11:06:30 +0530
+
 mamolinux-settings (26.04.2.1) resolute; urgency=medium
 
   * Update mamolinux lts release to 26.04.1
